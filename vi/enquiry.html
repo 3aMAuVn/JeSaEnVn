@@ -1,0 +1,105 @@
+---
+layout: default
+lang: vi
+title: "Gửi yêu cầu | Magic Math Master"
+description: "Gửi yêu cầu tới Magic Math Master. Đặt câu hỏi và chúng tôi sẽ tư vấn bước tiếp theo phù hợp nhất cho con bạn."
+---
+
+<main>
+  <div class="container">
+
+    <section class="hero-card" aria-label="Banner tư vấn">
+      <img class="hero-banner" src="{{ '/assets/images/banner.png' | relative_url }}" alt="Banner Magic Math Master" loading="eager" />
+      <div class="hero-copy">
+        <h1 class="hero-title">Gửi Yêu Cầu Tư Vấn</h1>
+        <p class="hero-desc">
+          Gửi câu hỏi của bạn — chúng tôi sẽ phản hồi sớm nhất có thể.<br>
+          Hãy cho chúng tôi biết <strong>lớp của con</strong>, mục tiêu của bạn
+          (<strong>bắt kịp / theo kịp / vươn lên</strong>), và các chủ đề bạn muốn được hỗ trợ.
+        </p>
+
+        <div class="hero-pills">
+          <span class="hero-pill">Các bước tiếp theo rõ ràng</span>
+          <span class="hero-pill">Giao tiếp thân thiện</span>
+          <span class="hero-pill">Giảng dạy ưu tiên tự tin</span>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-amber" href="{{ '/register.html' | relative_url }}">Đăng Ký Học Kèm</a>
+          <a class="btn btn-secondary" href="{{ '/club-register.html' | relative_url }}">
+            Đăng Ký Câu Lạc Bộ Toán
+            <span class="badge">CLB</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="enquiry-form">
+      <div class="form-card">
+        <div class="form-card-head">
+          <h2 class="form-card-title">Biểu Mẫu Tư Vấn Học Kèm</h2>
+        </div>
+
+        <div class="form-card-body">
+          <p class="note">
+            Biểu mẫu này dành cho <strong>học kèm</strong> (một-kèm-một, học nhóm, luyện thi thi đấu).
+            Câu Lạc Bộ Toán có biểu mẫu đăng ký riêng.
+          </p>
+
+          <iframe name="enquirySubmitFrame" style="display:none;"></iframe>
+
+          <form id="enquiryForm"
+                action="https://script.google.com/macros/s/AKfycbw3KTCtU35eY_r7F1tgkd16FlDM_C5ETnvgsLSaCNdybcuZvajIoy6lyuvznWu3VDg/exec"
+                method="post"
+                target="enquirySubmitFrame"
+                novalidate>
+
+            <input type="hidden" name="formType" value="tutoring-enquiry">
+
+            <div class="grid-2">
+              <div>
+                <label class="required">Tên phụ huynh / người giám hộ</label>
+                <input type="text" name="parent_name" required>
+              </div>
+              <div>
+                <label>Tên học sinh (tuỳ chọn)</label>
+                <input type="text" name="student_name">
+              </div>
+            </div>
+
+            <div class="grid-2">
+              <div>
+                <label class="required">Email</label>
+                <input type="email" name="email" required>
+              </div>
+              <div>
+                <label>Số điện thoại (tuỳ chọn)</label>
+                <input type="tel" name="mobile">
+              </div>
+            </div>
+
+            <label class="required">Nội dung yêu cầu của bạn</label>
+            <textarea name="message" required
+              placeholder="Cho chúng tôi biết hỗ trợ bạn cần, hình thức học mong muốn và các chủ đề cụ thể..."></textarea>
+
+            <label class="option">
+              <input type="checkbox" name="consent" value="Yes" required>
+              Tôi đồng ý để Magic Math Master liên hệ với tôi về yêu cầu này.
+            </label>
+
+            <button type="submit" class="btn btn-amber">Gửi yêu cầu</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<div id="thankYouModal">
+  <div class="modal-card">
+    <h3>Cảm ơn bạn!</h3>
+    <p>Yêu cầu của bạn đã được nhận. Chúng tôi sẽ liên hệ với bạn sớm.</p>
+    <button class="btn btn-amber" onclick="document.getElementById('thankYouModal').style.display='none'">OK</button>
+  </div>
+</div>

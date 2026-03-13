@@ -1,0 +1,276 @@
+---
+layout: default
+lang: vi
+title: "Đăng ký | Magic Math Master"
+description: "Đăng ký chương trình dạy kèm Toán tại Magic Math Master."
+---
+
+<main>
+  <div class="container">
+    <section class="hero-card" aria-label="Banner đăng ký Magic Math Master">
+      <img class="hero-banner" src="{{ '/assets/images/banner.png' | relative_url }}" alt="Banner Magic Math Master" loading="eager" />
+      <div class="hero-copy">
+        <h1 class="hero-title">Đăng Ký Học Kèm tại Magic Math Master</h1>
+        <p class="hero-desc">
+          Vui lòng hoàn thành biểu mẫu đăng ký này và chúng tôi sẽ liên hệ với bạn sớm để xác nhận bước tiếp theo tốt nhất cho con bạn.
+        </p>
+        <div class="hero-pills">
+          <span class="hero-pill">Prep đến Lớp 12</span>
+          <span class="hero-pill">Trực tuyến &amp; tại nhà</span>
+          <span class="hero-pill">Giảng dạy ưu tiên tự tin</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-card">
+      <h2 class="page-title">🧮 Đăng Ký Học Kèm tại Magic Math Master</h2>
+      <p class="lead"><strong>Biểu mẫu đăng ký chính thức của Magic Math Master (TS. Tuyết Vũ).</strong></p>
+      <p class="lead">Chúng tôi thu thập thông tin trong biểu mẫu này chỉ để liên hệ với bạn về việc học kèm, ghi danh và xếp lớp phù hợp.</p>
+      <p class="lead">Có câu hỏi?</p>
+      <div class="contact-list">
+        <a href="tel:+61402204599">📞 +61 402 204 599</a>
+        <a href="https://wa.me/61402204599" target="_blank" rel="noopener">🟢 WhatsApp</a>
+        <a href="mailto:magicmathmasters@gmail.com?subject=Magic%20Math%20Master%20Registration">✉️ magicmathmasters@gmail.com</a>
+      </div>
+      <p class="lead">Vui lòng hoàn thành biểu mẫu này nếu bạn muốn đăng ký các chương trình của Magic Math Master. Chúng tôi sẽ sớm liên hệ để xác nhận bước tiếp theo tốt nhất cho con bạn.</p>
+    </section>
+
+    <iframe name="registerSubmitFrame" style="display:none;" title="Register submission"></iframe>
+
+    <form id="registerForm"
+          action="https://script.google.com/macros/s/AKfycbw3KTCtU35eY_r7F1tgkd16FlDM_C5ETnvgsLSaCNdybcuZvajIoy6lyuvznWu3VDg/exec"
+          method="post"
+          target="registerSubmitFrame"
+          novalidate>
+      <input type="hidden" name="language" value="Vietnamese">
+
+      <section class="form-card">
+        <h3 class="section-title">Thông tin phụ huynh / người liên hệ</h3>
+
+        <div class="field-block">
+          <label class="required" for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="Địa chỉ email hợp lệ" required />
+          <p class="note">Chúng tôi chỉ sử dụng địa chỉ email của bạn để phản hồi đăng ký này.</p>
+        </div>
+
+        <div class="field-block">
+          <label class="required" for="parentName">🧑‍🤝‍🧑 Họ và tên phụ huynh / người giám hộ</label>
+          <input id="parentName" name="parent_name" type="text" placeholder="Họ và tên đầy đủ" required />
+        </div>
+
+        <div class="field-block">
+          <label class="required" for="mobileNumber">📱 Số điện thoại</label>
+          <input id="mobileNumber" name="mobile_number" type="tel" autocomplete="tel" placeholder="Số điện thoại" required />
+        </div>
+      </section>
+
+      <section class="form-card">
+        <h3 class="section-title">Phương thức liên hệ</h3>
+
+        <div class="field-block">
+          <label class="required" for="contactMethod">☎️ Phương thức liên hệ ưa thích</label>
+          <select id="contactMethod" name="contact_method" required data-target="contactOther" data-other-value="Other">
+            <option value="" selected disabled>Chọn một tuỳ chọn</option>
+            <option value="Email">Email</option>
+            <option value="Phone">Điện thoại</option>
+            <option value="Text">Nhắn tin</option>
+            <option value="WhatsApp (if used)">WhatsApp (nếu dùng)</option>
+            <option value="Other">Khác</option>
+          </select>
+          <div id="contactOther" class="inline-other">
+            <input type="text" name="contact_method_other" placeholder="Vui lòng ghi rõ" />
+          </div>
+        </div>
+
+        <div class="field-block">
+          <label for="studentName">🧒🧒 Họ và tên học sinh</label>
+          <input id="studentName" name="student_name" type="text" placeholder="Họ và tên đầy đủ" />
+        </div>
+      </section>
+
+      <section class="form-card">
+        <h3 class="section-title">Thông tin học sinh</h3>
+
+        <div class="field-block">
+          <label class="required" for="yearLevel">🎓 Lớp hiện tại</label>
+          <select id="yearLevel" name="year_level" required data-target="yearOther" data-other-value="Other">
+            <option value="" selected disabled>Chọn lớp hiện tại</option>
+            <option value="Prep or Foundation">Prep hoặc Foundation</option>
+            <option value="Grade 1">Lớp 1</option>
+            <option value="Grade 2">Lớp 2</option>
+            <option value="Grade 3">Lớp 3</option>
+            <option value="Grade 4">Lớp 4</option>
+            <option value="Grade 5">Lớp 5</option>
+            <option value="Grade 6">Lớp 6</option>
+            <option value="Grade 7">Lớp 7</option>
+            <option value="Grade 8">Lớp 8</option>
+            <option value="Grade 9">Lớp 9</option>
+            <option value="Grade 10">Lớp 10</option>
+            <option value="Grade 11">Lớp 11</option>
+            <option value="Grade 12">Lớp 12</option>
+            <option value="Other">Khác (vui lòng ghi rõ)</option>
+          </select>
+          <div id="yearOther" class="inline-other">
+            <input type="text" name="year_level_other" placeholder="Vui lòng ghi rõ lớp hiện tại" />
+          </div>
+        </div>
+      </section>
+
+      <section class="form-card">
+        <h3 class="section-title">Chọn chương trình</h3>
+
+        <fieldset class="field-block">
+          <legend class="required">📘 Bạn muốn đăng ký gì?</legend>
+          <div class="option-list">
+            <label class="option"><input type="checkbox" name="register_for" value="One-to-one" /> Học một-kèm-một</label>
+            <label class="option"><input type="checkbox" name="register_for" value="Group lessons" /> Học nhóm</label>
+            <label class="option"><input type="checkbox" name="register_for" value="Maths competition training" /> Luyện thi thi đấu Toán</label>
+          </div>
+          <p id="registerError" class="error">Vui lòng chọn ít nhất một chương trình.</p>
+        </fieldset>
+
+        <div class="field-block">
+          <label class="required" for="lessonType">🏫 Hình thức học</label>
+          <select id="lessonType" name="lesson_type" required data-target="lessonOther" data-other-value="Other">
+            <option value="" selected disabled>Chọn hình thức học</option>
+            <option value="Online one-to-one">Trực tuyến một-kèm-một</option>
+            <option value="Face-to-face one-to-one (Coburg/ nearby)">Tại nhà một-kèm-một (Coburg/lân cận)</option>
+            <option value="Face-to-face group (Coburg area/nearby)">Tại nhà nhóm (khu vực Coburg/lân cận)</option>
+            <option value="Group (online)">Nhóm (trực tuyến)</option>
+            <option value="School group program (at student's school)">Chương trình nhóm tại trường học</option>
+            <option value="Either is fine">Cả hai đều được</option>
+            <option value="Not sure yet">Chưa chắc chắn</option>
+            <option value="Other">Khác</option>
+          </select>
+          <div id="lessonOther" class="inline-other">
+            <input type="text" name="lesson_type_other" placeholder="Vui lòng ghi rõ" />
+          </div>
+        </div>
+      </section>
+
+      <section class="form-card">
+        <h3 class="section-title">Mục tiêu học tập</h3>
+
+        <div class="field-block">
+          <label class="required" for="helpAreas">✏️ Con bạn cần hỗ trợ ở những lĩnh vực nào?</label>
+          <p class="helper"><strong>Ví dụ:</strong> Phân số, toán có lời văn, xây dựng tự tin, ôn thi, giải quyết vấn đề.</p>
+          <textarea id="helpAreas" name="help_areas" placeholder="Nhập câu trả lời dài" required></textarea>
+        </div>
+
+        <div class="field-block">
+          <label for="questions">❓ Bạn có câu hỏi nào cho Magic Math Master không?</label>
+          <p class="helper"><strong>Ví dụ:</strong> Học phí, lịch học, sĩ số lớp, phương pháp giảng dạy, hoặc trình độ học.</p>
+          <textarea id="questions" name="questions" placeholder="Nhập câu trả lời dài"></textarea>
+        </div>
+      </section>
+
+      <section class="form-card privacy">
+        <h3 class="section-title">Quyền riêng tư &amp; đồng ý</h3>
+
+        <div class="field-block">
+          <label class="required" for="consent">🔒 Quyền riêng tư &amp; Đồng ý</label>
+          <p class="lead">Chúng tôi chỉ sử dụng thông tin của bạn để phản hồi đăng ký này.</p>
+
+          <label class="option">
+            <input id="consent" name="consent" type="checkbox" value="Yes" required />
+            Tôi đồng ý để Magic Math Master liên hệ với tôi về đăng ký này và sử dụng thông tin của tôi cho mục đích này.
+          </label>
+
+          <div class="field-block" style="margin-top: 16px;">
+            <label for="promoConsent">📣🖼️🎥 Tuỳ chọn – Đồng ý sử dụng hình ảnh/nội dung</label>
+            <p class="note">
+              Magic Math Master có thể thỉnh thoảng chia sẻ các ví dụ về bài làm hoặc thành tích của học sinh (ví dụ: trên trang web)
+              cho mục đích giáo dục hoặc quảng bá. Học sinh chỉ được nhận diện bằng tên và chữ cái đầu của họ
+              (ví dụ: "Ben S, Lớp 4"), và không có thông tin cá nhân nhạy cảm nào được chia sẻ. Việc đồng ý là tuỳ chọn và bạn
+              có thể rút lại bất kỳ lúc nào bằng cách liên hệ với chúng tôi.
+            </p>
+
+            <input type="hidden" name="promo_consent" value="No" />
+            <label class="option">
+              <input id="promoConsent" name="promo_consent" type="checkbox" value="Yes" />
+              Có, tôi đồng ý để Magic Math Master chia sẻ các ví dụ đã ẩn danh về bài làm/thành tích của con tôi như mô tả trên.
+            </label>
+          </div>
+        </div>
+
+        <div class="submit-row">
+          <button type="submit" class="btn btn-amber">Gửi đăng ký</button>
+          <span class="small">🌸 Khi bạn sẵn sàng, vui lòng nhấn Gửi để hoàn tất đăng ký.</span>
+        </div>
+      </section>
+    </form>
+  </div>
+</main>
+
+<div id="thankYouModal" role="dialog" aria-modal="true" aria-label="Cảm ơn">
+  <div class="modal-card">
+    <h3 style="margin:0 0 8px;">Cảm ơn bạn!</h3>
+    <p style="margin:0 0 14px;">Đăng ký của bạn đã được nhận. Chúng tôi sẽ sớm liên hệ với bạn.</p>
+    <button class="btn btn-amber" id="thankYouOkBtn" type="button">OK</button>
+  </div>
+</div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const form = document.getElementById('registerForm');
+  const submitFrame = document.querySelector('iframe[name="registerSubmitFrame"]');
+  const checkboxGroup = [...document.querySelectorAll('input[name="register_for"]')];
+  const registerError = document.getElementById('registerError');
+
+  const modal = document.getElementById('thankYouModal');
+  const okBtn = document.getElementById('thankYouOkBtn');
+
+  let submissionPending = false;
+
+  function validatePrograms() {
+    const hasSelection = checkboxGroup.some(box => box.checked);
+    registerError.classList.toggle('show', !hasSelection);
+    checkboxGroup.forEach(box => box.setCustomValidity(hasSelection ? '' : 'Vui lòng chọn ít nhất một chương trình.'));
+    return hasSelection;
+  }
+
+  checkboxGroup.forEach(box => box.addEventListener('change', validatePrograms));
+
+  function syncSelectOther(select) {
+    const targetId = select.dataset.target;
+    const otherValue = select.dataset.otherValue;
+    if (!targetId || !otherValue) return;
+    const target = document.getElementById(targetId);
+    if (!target) return;
+    const isActive = select.value === otherValue;
+    target.classList.toggle('show', isActive);
+    const field = target.querySelector('input');
+    if (field) {
+      field.required = isActive;
+      if (!isActive) field.value = '';
+    }
+  }
+
+  document.querySelectorAll('select[data-target]').forEach(select => {
+    select.addEventListener('change', () => syncSelectOther(select));
+    syncSelectOther(select);
+  });
+
+  okBtn.addEventListener('click', () => { modal.style.display = 'none'; });
+
+  submitFrame.addEventListener('load', () => {
+    if (!submissionPending) return;
+    submissionPending = false;
+    modal.style.display = 'flex';
+    form.reset();
+    document.querySelectorAll('select[data-target]').forEach(select => syncSelectOther(select));
+    validatePrograms();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  form.addEventListener('submit', (event) => {
+    const programsValid = validatePrograms();
+    if (!programsValid || !form.checkValidity()) {
+      event.preventDefault();
+      form.reportValidity();
+      return;
+    }
+    submissionPending = true;
+  });
+</script>
